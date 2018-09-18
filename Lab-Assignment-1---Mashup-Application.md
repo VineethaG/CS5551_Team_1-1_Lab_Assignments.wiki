@@ -25,7 +25,7 @@
 <h6>Login validation using Local Storage</h6>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/login_local%20storage.png">
 <h4>Using 'Localstorage.getItem' username & password are validated and redirected to Home page</h4>
-<h3>OAuth Login using Facebook/h3>
+<h3>OAuth Login using Facebook</h3>
 <h6>Facebook Button</h6>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/fb_button.png">
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/fb%20login.png">
