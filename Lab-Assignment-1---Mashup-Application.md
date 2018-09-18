@@ -11,7 +11,7 @@
  <p><strong>Email Id: </strong>vkrwc@mail.umkc.edu</p>
 <p><strong>Class Id: </strong>26</p>
  </blockquote>
-<h4>Objective:</h4><p> To create am application using Angular JS and Bootstrap framework.  Mashup Application should be implemented.Web page should have login feature using HTML localStorage,  Social login by using any of the OAuth 2.0 Service from Social Networking Service Provider, Project and Contact pages.</p>
+<h4>Objective:</h4><p> To create am application using Angular JS and Bootstrap framework. Mashup Application should be implemented. Web page should have login feature using HTML localStorage,  Social login by using any of the OAuth 2.0 Service from Social Networking Service Provider, Project and Contact pages.</p>
 <h4>Approch:<h4> <p>Used HTML5, Angular JS and Bootstrap</p>
 <h4>Code Snippets and Application Screenshots:<h4>
 <h5>Task 1: Login and Register Pages</h5>
