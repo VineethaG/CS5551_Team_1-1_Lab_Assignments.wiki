@@ -8,7 +8,7 @@
  </blockquote>
 <blockquote>
  <p><strong>Name: </strong>Vidyullatha Lakshmi Kaza </p>
- <p><strong>Email Id: </strong>vkrwc@mail.umkc.eduv</p>
+ <p><strong>Email Id: </strong>vkrwc@mail.umkc.edu</p>
 <p><strong>Class Id: </strong>26</p>
  </blockquote>
 <h4>Objective:</h4><p> To create we application using Angular JS and Bootstrap framework.  Mashup Application should be implemented.Web page should have login feature using HTML localStorage,  Social login by using any of the OAuth 2.0 Service from Social Networking Service Provider, Project and Contact pages.</p>
