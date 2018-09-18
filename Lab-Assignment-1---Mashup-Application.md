@@ -67,6 +67,8 @@
 <h6>Created 3 iterations and issues for each iteration</h6>
 <h6>Iteration 3 Burndown chart</h6>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/zenhub2.png">
+<h6>Contribution Chart:</h6>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/contributionchart.png">
 <h4>School Library System Class Diagram:</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/download.jpg">
 <h6 align="justify">First, the librarian will check whether the person has a membership or not. If not librarian will create a new account for the person. If a person has the membership he/she has to enter login credentials and the system will verify the login credentials. A Librarian can access information related to number of books issued for the candidate, and the system checks whether any fine related with the account etc.
