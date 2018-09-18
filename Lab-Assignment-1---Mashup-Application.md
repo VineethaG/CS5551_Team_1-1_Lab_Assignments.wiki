@@ -56,7 +56,7 @@
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/project_page.png">
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/contactPAge.png">
 <h6>On clicking submit button the message below is displayed</h6>
-img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/contactPAge1.png">
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/contactPAge1.png">
 <h4>Task 4: We made the application more responsive using Angular JS & JQUERY</h4>
 <h4>Task 5: Quality Check: JSLint</h4>
 <h6>Checked the java script quality and improved the code quality using JSLint Toll.</h6>
