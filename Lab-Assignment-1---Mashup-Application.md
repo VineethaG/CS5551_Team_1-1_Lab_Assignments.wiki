@@ -11,7 +11,7 @@
  <p><strong>Email Id: </strong>vkrwc@mail.umkc.edu</p>
 <p><strong>Class Id: </strong>26</p>
  </blockquote>
-<h4>Objective:</h4><p> To create we application using Angular JS and Bootstrap framework.  Mashup Application should be implemented.Web page should have login feature using HTML localStorage,  Social login by using any of the OAuth 2.0 Service from Social Networking Service Provider, Project and Contact pages.</p>
+<h4>Objective:</h4><p> To create am application using Angular JS and Bootstrap framework.  Mashup Application should be implemented.Web page should have login feature using HTML localStorage,  Social login by using any of the OAuth 2.0 Service from Social Networking Service Provider, Project and Contact pages.</p>
 <h4>Approch:<h4> <p>Used HTML5, Angular JS and Bootstrap</p>
 <h4>Code Snippets and Application Screenshots:<h4>
 <h5>Task 1: Login and Register Pages</h5>
@@ -71,7 +71,7 @@
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/download.jpg">
 <h6 align="justify">First, the librarian will check whether the person has a membership or not. If not librarian will create a new account for the person. If a person has the membership he/she has to enter login credentials and the system will verify the login credentials. A Librarian can access information related to number of books issued for the candidate, and the system checks whether any fine related with the account etc.
 
-The relation between Librarian and Member is multiplicity. It can be one to many or zero to many. One member can access zero to a certain limit of books which we can clearly get from member to book relationship.
+The relation between Librarian and Member is the multiplicity. It can be one to many or zero to many. One member can access zero to a certain limit of books which we can clearly get from member to book relationship.
 
 Composition Relationship will exist between Catalog and Books only when catalog exists. If catalogue is not there then books will automatically be destroyed.
 
