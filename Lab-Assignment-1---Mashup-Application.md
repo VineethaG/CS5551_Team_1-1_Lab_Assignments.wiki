@@ -78,7 +78,7 @@ Composition Relationship will exist between Catalog and Books only when catalog 
 In inheritance Relationship Subclass inherits all the attributes and methods of the superclass or parent class. Here in our example “Books” is the parent class and issuable, reference, magazines and journals are the child class or subclass. If the student select book from subclass then extra attributes have to be executed. Similar with Member Class, Member Class also has two inheritances.</h6>
 <h4>References:</h4> 
 <h6>Faceboook login:</h6><a href="https://developers.facebook.com/docs/facebook-login/web/login-button">https://developers.facebook.com/docs/facebook-login/web/login-button</h6>
-<h6>Knowledge graph search API: </h6><a href="https://developers.google.com/knowledge graph/reference/rest/v1/"><h6><a href="</a>
+<h6>Knowledge graph search API: </h6><a href="https://developers.google.com/knowledge graph/reference/rest/v1/">https://developers.google.com/knowledge graph/reference/rest/v1/</a>
 <h6>Face++ API: </h6><a href="https://www.faceplusplus.com/">https://www.faceplusplus.com/</a>
 
 
