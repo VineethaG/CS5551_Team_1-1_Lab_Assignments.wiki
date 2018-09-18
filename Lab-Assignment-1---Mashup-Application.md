@@ -53,8 +53,8 @@
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/fd_code_display.png">
 <h4>Task 3: About and Contact Pages</h4>
 <h6>Project Page: In project page we explained about the project briefly</h6>
-<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/project_page.png">
-<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/contactPAge.png">
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/Project%20Page.png">
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/Contact%20Page.png">
 <h6>On clicking submit button the message below is displayed</h6>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/contactPAge1.png">
 <h4>Task 4: We made the application more responsive using Angular JS & JQUERY</h4>
