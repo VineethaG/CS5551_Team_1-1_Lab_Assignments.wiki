@@ -69,13 +69,18 @@
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/zenhub2.png">
 <h4>School Library System Class Diagram:</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignement%201/documentation/screenshots/download.jpg">
-<h6>First, the librarian will check whether the person has a membership or not. If not librarian will create a new account for the person. If a person has the membership he/she has to enter login credentials and the system will verify the login credentials. A Librarian can access information related to number of books issued for the candidate, and the system checks whether any fine related with the account etc.
+<h6 align="justify">First, the librarian will check whether the person has a membership or not. If not librarian will create a new account for the person. If a person has the membership he/she has to enter login credentials and the system will verify the login credentials. A Librarian can access information related to number of books issued for the candidate, and the system checks whether any fine related with the account etc.
 
 The relation between Librarian and Member is multiplicity. It can be one to many or zero to many. One member can access zero to a certain limit of books which we can clearly get from member to book relationship.
 
 Composition Relationship will exist between Catalog and Books only when catalog exists. If catalogue is not there then books will automatically be destroyed.
 
 In inheritance Relationship Subclass inherits all the attributes and methods of the superclass or parent class. Here in our example “Books” is the parent class and issuable, reference, magazines and journals are the child class or subclass. If the student select book from subclass then extra attributes have to be executed. Similar with Member Class, Member Class also has two inheritances.</h6>
+<h4>References:</h4> 
+<h6>Faceboook login:</h6><a href="https://developers.facebook.com/docs/facebook-login/web/login-button">https://developers.facebook.com/docs/facebook-login/web/login-button</h6>
+<h6>Knowledge graph search API: </h6><a href="https://developers.google.com/knowledge graph/reference/rest/v1/"><h6><a href="</a>
+<h6>Face++ API: </h6><a href="https://www.faceplusplus.com/">https://www.faceplusplus.com/</a>
+
 
 </body>
 </html>
