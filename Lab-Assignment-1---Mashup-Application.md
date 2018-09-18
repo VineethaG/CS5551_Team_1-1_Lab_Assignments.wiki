@@ -80,6 +80,9 @@ In inheritance Relationship Subclass inherits all the attributes and methods of 
 <p>Faceboook login:<a href="https://developers.facebook.com/docs/facebook-login/web/login-button">https://developers.facebook.com/docs/facebook-login/web/login-button</a><p>
 <p>Knowledge graph search API: <a href="https://developers.google.com/knowledge graph/reference/rest/v1/">https://developers.google.com/knowledge graph/reference/rest/v1/</a></p>
 <p>Face++ API: <a href="https://www.faceplusplus.com/">https://www.faceplusplus.com/</a></p>
+<p>Video Link: <a href="https://www.youtube.com/watch?v=yVYCByaikbM">https://www.youtube.com/watch?v=yVYCByaikbM</a><p>
+<p>GitHub link: <a href="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/wiki/Lab-Assignment-1---Mashup-Application">https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/tree/master/Lab%20Assignement%201/source/Lab1</a><p>
+<p>Source Code Link: <a href="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/tree/master/Lab%20Assignement%201/source/Lab1">https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/tree/master/Lab%20Assignement%201/source/Lab1</a><p>
 
 
 </body>
