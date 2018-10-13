@@ -85,9 +85,10 @@ XML layout of the functionality
 Data retrieval has been performed using ajax call as shown,
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/CognitiveCode.PNG)
 
-
+Logout functionality has even been implemented, 
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/CognitiveScreen.PNG)
 
+Clicking the Find Out! button Interprets the image and fetch the Facial data (Age, Gender & Emotions)  using Cognitive API
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/CognitiveOutput.PNG)
 
 
