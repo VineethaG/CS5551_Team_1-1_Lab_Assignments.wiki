@@ -32,7 +32,7 @@
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshot/GoogleApi_UI.jpeg" width="50%" height="50%" >
 <h5>Web Service 2: Foursquare API: Displayed the 5 Medical Stores near to our location depending on Lattitude & Logitude of current location in COntact Page</h5>
 <h5>Conatct.html</h5>
-<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshost/fourSquare_Html.png">
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshot/fourSquare_Html.png">
 
 <h6>On Loadingthe Contact Page, Current location id obtained using Geo location plugin</h6>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshot/fourSquare_ts.png">
