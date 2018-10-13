@@ -73,14 +73,18 @@ Now run the application. 
 
 ## Home Activity
 
+Implemented the facial recognition which determines the Age, Gender & Emotion using Microsoft Cognitive Facial Recognition 
+API. Code that has been implemented to achieve the aforementioned is as follows,
+
+WebView which displays the functionality of our script.
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/ActionActivity.PNG)
 
-
+XML layout of the functionality 
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/activity_action.PNG)
 
-![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/activity_action.PNG)
-
+Data retrieval has been performed using ajax call as shown,
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/CognitiveCode.PNG)
+
 
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/CognitiveScreen.PNG)
 
