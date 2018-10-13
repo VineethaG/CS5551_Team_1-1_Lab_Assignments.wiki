@@ -103,3 +103,6 @@ XML layout code as follows,
 Implementation,
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/CompassAppScreen.png)
 
+
+Video Link
+https://youtu.be/ORqytc5UsUc
