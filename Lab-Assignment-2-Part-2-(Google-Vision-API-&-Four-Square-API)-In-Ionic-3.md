@@ -30,7 +30,7 @@
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshost/displayingResponse.png">
 <h5>Home Page</h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshost/GoogleApi_UI.jpeg" width="50%" height="50%" >
-<h3>Web Service 2: Foursquare API: Displayed the 5 Medical Stores near to our location depending on Lattitude & Logitude of current location in COntact Page</h3>
+<h5>Web Service 2: Foursquare API: Displayed the 5 Medical Stores near to our location depending on Lattitude & Logitude of current location in COntact Page</h5>
 <h5>Conatct.html</h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshost/fourSquare_Html.png">
 
@@ -46,5 +46,9 @@
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshost/showMap_googleApi.png">
 <h5>To add Markers</h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshost/set%26addMarkers_ts.png">
+
+<p>Unit Test Cases:</p>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshot/karma_outpu.png">
+<ig src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshot/karma_js.png">
 </body>
 </html>
