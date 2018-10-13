@@ -20,30 +20,19 @@ When we click Add App, a file named google-services.json will be downloaded. W
 
 Project level build.gradle file and modify it as follows.
 
-Pic
+![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/gradle_project.PNG)
 
 App level build.gradle file is as follows.
 
-Pic
+![]( https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/gradle_app.PNG)
 
 Now sync your project with Gradle.
 
 ## Adding Firebase Authentication
 
-We are building a user registration application, we need to add Firebase Authentication to our project. For this go inside app level build.gradle file and inside dependencies block add the following line.
+We are building a user registration application, we need to add Firebase Authentication to our project. For this go inside app level build.gradle file and inside dependencies, block add the following line.
 
-dependencies {
-
-    compile fileTree(dir: 'libs', include: ['*.jar'])
-
-    testCompile 'junit:junit:4.12'
-
-    compile 'com.android.support:appcompat-v7:24.0.0'
- 
-    //add this line
-
-    compile 'com.google.firebase:firebase-auth:9.2.1'
-}
+![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/gradle_app%20-%20Copy.PNG)
 
 ## Enabling Email/Password Authentication
 Firebase panel -> Develop -> Auth
@@ -53,40 +42,33 @@ Set Up Sign In Method -> Email/Password ->Enable -> Save.
 ## Creating User Signup Form
 Now we will create a form in our activity from where user can Sign Up to our app.
 
-activity_main.xml code. Pic
-
-Activity_main.xml pic
+![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/activity_main.PNG)
 
 The above code will generate the following UI.
  
-_Pic_
+![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/SigninScreen.PNG)
 
 ## Understanding Firebase Signup
 This is the main part of our Android Firebase project. 
 ### Step #1
 First we will define a FirebaseAuth object. Then inside method onCreate() we will initialize this object. See the following code snippet.
 
-Pic
+![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/MainActivity.PNG)
 
 ### Step #2
 Now we will call the method createUserWithEmailAndPassword() from the FirebaseAuth object. This method take two String parameters for email and password. And we attach a OnCompleteListener on it to check the task is completed or not.
 
-Pic
+![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/firebaseCreate.PNG)
 
 ## Implementing Firebase Signup
-The following code in your MainActivity.java
-
-MainActivity.java Pic
 
 Add internet permission to your AndroidManifest.xml file.
 
-AndroidManifest.xml Pic
+![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/AndoidManifest.PNG)
 
 Now run the application. 
 
-Click on Signup and if you got the success message. Check your firebase console.
- 
-Pic
+![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/RegisterScreen.PNG)
 
 
 ## Home Activity
