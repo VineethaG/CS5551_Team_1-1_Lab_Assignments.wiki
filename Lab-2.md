@@ -30,7 +30,7 @@ Now sync your project with Gradle.
 
 ## Adding Firebase Authentication
 
-We are building a user registration application, we need to add Firebase Authentication to our project. For this go inside app level build.gradle file and inside dependencies, block add the following line.
+We are building a user registration application, we need to add Firebase Authentication to our project. For this go inside app level build.gradle file and inside dependencies block, add the following line.
 
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/gradle_app%20-%20Copy.PNG)
 
