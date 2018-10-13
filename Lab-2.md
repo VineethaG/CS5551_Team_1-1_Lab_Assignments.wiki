@@ -94,10 +94,12 @@ Clicking the Find Out! button Interprets the image and fetch the Facial data (Ag
 
 ## Compass Activity
 
-Mobile sensor namely Magnetometer has been used to determine the directions, Code as follows,
+Mobile sensor has been used to determine the directions, Code as follows,
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/CompassActivity.PNG)
 
+XML layout code as follows,
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/activity_compass.PNG)
 
+Implementation,
 ![](https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/Part-1/Documentation/CompassAppScreen.png)
 
