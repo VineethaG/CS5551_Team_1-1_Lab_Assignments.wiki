@@ -54,7 +54,7 @@
 <h4>References:</h4> 
 <p><ul><li>Google Vision Text Detection: <a href="https://cloud.google.com/vision/docs/detecting-text">https://cloud.google.com/vision/docs/detecting-text</a></li>
 <li>	<a href="https://developers.google.com/maps/documentation/javascript/get-api-key>https://developers.google.com/maps/documentation/javascript/get-api-key</a></li>
-<li>	<a href="Google Maps: https://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/">Google Maps: https://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/</a></li></ul></p>
+<li>Google Maps: 	<a href="https://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/">Google Maps: https://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/</a></li></ul></p>
 <h4>Part 2 Video Link:</h4><a href=" https://www.youtube.com/watch?v=XxPx0EfVrTY&feature=youtu.be">https://www.youtube.com/watch?v=XxPx0EfVrTY&feature=youtu.be</a>
 
 </body>
