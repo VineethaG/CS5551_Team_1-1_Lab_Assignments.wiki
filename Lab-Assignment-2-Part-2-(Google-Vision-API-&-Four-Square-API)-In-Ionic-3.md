@@ -1,0 +1,1 @@
+Lab Assignment 2 Part 2 (Google Vision API & Four Square API) In Ionic 3
