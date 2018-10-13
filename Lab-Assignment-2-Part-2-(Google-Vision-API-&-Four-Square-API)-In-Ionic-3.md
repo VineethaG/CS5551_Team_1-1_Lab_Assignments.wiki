@@ -50,5 +50,12 @@
 <p>Unit Test Cases:</p>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshot/karma_outpu.png">
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%202/documentation/lab2_Screenshot/karma_js.png">
+
+<h4>References:</h4> 
+<p><ul><li>Google Vision Text Detection: <a href="https://cloud.google.com/vision/docs/detecting-text">https://cloud.google.com/vision/docs/detecting-text</a></li>
+<li>	<a href="https://developers.google.com/maps/documentation/javascript/get-api-key>https://developers.google.com/maps/documentation/javascript/get-api-key</a></li>
+<li>	<a href="Google Maps: https://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/">Google Maps: https://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/</a></li></ul></p>
+<h4>Part 2 Video Link:</h4><a href=" https://www.youtube.com/watch?v=XxPx0EfVrTY&feature=youtu.be">https://www.youtube.com/watch?v=XxPx0EfVrTY&feature=youtu.be</a>
+
 </body>
 </html>
