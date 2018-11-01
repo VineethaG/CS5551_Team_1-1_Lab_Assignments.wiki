@@ -50,6 +50,13 @@
 
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/deleteApp.png">
 
+<h3>Node Module</h3>
+<h5>We have used ‘nodemailer’ node module to send the emails to the registered user.</h5>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/nodemodule.png">
+<h5>On successful registration and saving the details in Database. Mail Will be sent to user.
+Installed nodemailer: 
+// npm install nodemailer --save 
+</h5>
 <h3>User Interface Pages</h3>
 <h5>Register Page</h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/registerpage.png">
