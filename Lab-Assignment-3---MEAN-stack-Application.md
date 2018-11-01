@@ -18,6 +18,11 @@
 <li>Application should have good UI</li>
 <li>To deploy the application on any cloud services</li></ul>
 <h4>Approach:</h4>
+<h4>Created the collection for storing the user details</h4>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/mongocollection.png">
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/mongo.png">
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/registerDetailsSchema.png">
+
 
 <h4>References:</h4> 
 <p><ul><li>Google Vision Text Detection: <a href="https://cloud.google.com/vision/docs/detecting-text">https://cloud.google.com/vision/docs/detecting-text</a></li>
