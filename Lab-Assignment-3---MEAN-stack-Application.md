@@ -23,21 +23,27 @@
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/mongo.png">
 <h4>Defined the User_Details Schema  </h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/registerDetailsSchema.png">
-<h3>User Registration</h3>
+<h3>User Registration Request</h3>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/registerRequest.png">
 
+<h5>If Entered Email ID is already present in Database then it throws an error else it saves the details using 'model.save' function. </h5>
 <h4>Routing to /register</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/registerApp.png">
-<h3>Login Page</h3>
+<h3>Login Request</h3>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/loginRequest.png">
+<h5>On successful login user details will be stored in session storage.</h5>
+<h5>If email id is found in DB and password matches, then user successfully login. </h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/loginApp.png">
 
+<h5>On Successful login and loadng the home page- user details will be auto filled in the profile page.</h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/userDetails_auto.png">
 
+<h5>User Profile Form can updated</h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/update.png">
 
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/updateApp.png">
 
+<h5>In user list page all the users are fetched and auto populated</h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/userslist_auto.png">
 
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_Lab_Assignments/blob/master/Lab%20Assignment%203/documentation/screenshots/getusersApp.png">
