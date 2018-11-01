@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<body>
+<h4>Team Details - Lab Id: 1-1</h4>
+<blockquote>
+ <p><strong>Name: </strong> Vineetha Gummadi</p>
+ <p><strong>Email Id: </strong>vgk9k@mail.umkc.edu</p>
+<p><strong>Class Id: </strong>15</p>
+ </blockquote>
+<blockquote>
+ <p><strong>Name: </strong>Vidyullatha Lakshmi Kaza </p>
+ <p><strong>Email Id: </strong>vkrwc@mail.umkc.edu</p>
+<p><strong>Class Id: </strong>26</p>
+ </blockquote>
+
+<h4>Objective:</h4> <ul><li>To create collection in MongoDB to store the user details </li>
+<li>Must implement CRUD operations in MongoDB</li>
+<li>To use atleast one Node-module related to our project</li>
+<li>Application should have good UI</li>
+<li>To deploy the application on any cloud services</li></ul>
+<h4>Approach:</h4>
+
+<h4>References:</h4> 
+<p><ul><li>Google Vision Text Detection: <a href="https://cloud.google.com/vision/docs/detecting-text">https://cloud.google.com/vision/docs/detecting-text</a></li>
+
+<li>Google Maps: 	<a href="https://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/">Google Maps: https://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/</a></li>
+
+<li>	<a href="https://developers.google.com/maps/documentation/javascript/get-api-key">https://developers.google.com/maps/documentation/javascript/get-api-key</a></li>
+</ul></p>
+<h4>Part 2 Video Link:</h4><a href=" https://www.youtube.com/watch?v=XxPx0EfVrTY&feature=youtu.be">https://www.youtube.com/watch?v=XxPx0EfVrTY&feature=youtu.be</a>
+
+</body>
+</html>
