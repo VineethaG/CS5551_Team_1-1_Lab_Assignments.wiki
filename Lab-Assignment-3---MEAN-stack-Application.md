@@ -76,7 +76,8 @@ Installed nodemailer:
 <li>Connecting to MonggoDB and CRUD operations: 	<a href="https://mongoosejs.com/">https://mongoosejs.com/</a></li>
 
 </ul></p>
-<h4>Video Link:</h4><a href=" ="></a>
-<h4>Application Link- Heroku:  </h4><a href="https://grisly-castle-45369.herokuapp.com/">https://grisly-castle-45369.herokuapp.com/</a>
+<h4>Video Link:MEAN Stack Application</h4><a href=" https://www.youtube.com/watch?v=cRpKEYDW9XA&t=42s">https://www.youtube.com/watch?v=cRpKEYDW9XA&t=42s</a>
+<h4>Heroku Deployment</h4><a href="https://www.youtube.com/watch?v=xZHLOrbkk0s&t=2s">https://www.youtube.com/watch?v=xZHLOrbkk0s&t=2s</a>
+<h4>Application Link- Heroku:  </h4><a href="http://grisly-castle-45369.herokuapp.com/">https://grisly-castle-45369.herokuapp.com/</a>
 </body>
 </html>
